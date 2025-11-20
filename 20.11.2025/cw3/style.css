@@ -1,0 +1,33 @@
+
+*{
+    color: black;
+    font-size: 10px;
+}
+
+
+h1 {
+    color: green;
+    font-size: 50px;
+}
+
+
+ol {
+    color: red;
+    font-size: 14px;
+}
+
+ul {
+    color: blue;
+    font-size: 16px;
+}
+
+
+.lista2-ol {
+    color: purple;
+    font-size: 18px;
+}
+
+.lista2-ul {
+    color: orange;
+    font-size: 20px;
+}
